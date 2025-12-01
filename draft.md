@@ -1,4 +1,4 @@
-20-Minute Talk: “AI as the New Calculator”
+20-Minute Talk: “From Calculators to Copilots: How AI is Changing Development”
 
 A friendly, high-level introduction for aspiring developers
 
